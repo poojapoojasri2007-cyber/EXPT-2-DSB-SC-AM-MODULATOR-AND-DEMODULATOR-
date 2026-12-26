@@ -38,13 +38,46 @@ after demodulation.
  Execute the code 
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
+# CODE
+```
+clc;
+clear;
+close;
+
+Em=200
+Fm=5
+Ec=2000
+Fc=10
+Fs=20000
+t=0:1/Fs:0.05;
+
+am=Em*sin(2*%pi*Fm*t);
+subplot(3,1,1);
+plot(t,am);
+title("Message Signal");
+
+c=Ec*sin(2*%pi*Fc*t);
+subplot(3,1,2);
+plot(t,c);
+title("Carrier Signal");
+
+dsb=am .*c;
+subplot(3,1,3);
+plot(t,dsb);
+title("DSB-Wave");
+```
 # TABULATION
 
+<img width="894" height="1600" alt="image" src="https://github.com/user-attachments/assets/35a3a2ac-1759-4cc5-a612-2e38aed94d82" />
 
 # CALCULATION
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/7e580f91-87a6-4d5f-93fe-3438d0e459a9" />
+<img width="1599" height="1531" alt="image" src="https://github.com/user-attachments/assets/8d0621a2-0a1d-4902-be3b-d5f7166aa08b" />
 
 
 # MODEL GRAPH
+<img width="1599" height="1498" alt="image" src="https://github.com/user-attachments/assets/78b26ead-e912-4902-9da1-418b8b868931" />
 
 # RESULT
 
+Thus, the Double sideband suppressed carrier (DSB-SC) using was successfully generated using Scilab.
