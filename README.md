@@ -68,15 +68,17 @@ title("DSB-Wave");
 ```
 # TABULATION
 
-<img width="894" height="1600" alt="image" src="https://github.com/user-attachments/assets/35a3a2ac-1759-4cc5-a612-2e38aed94d82" />
+![Experiment 2 — tabulation, page 1](images/ex2-page-01.jpg)
 
 # CALCULATION
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/7e580f91-87a6-4d5f-93fe-3438d0e459a9" />
-<img width="1599" height="1531" alt="image" src="https://github.com/user-attachments/assets/8d0621a2-0a1d-4902-be3b-d5f7166aa08b" />
 
+![Experiment 2 — calculation, page 2](images/ex2-page-02.jpg)
+
+![Experiment 2 — calculation, page 3](images/ex2-page-03.jpg)
 
 # MODEL GRAPH
-<img width="1599" height="1498" alt="image" src="https://github.com/user-attachments/assets/78b26ead-e912-4902-9da1-418b8b868931" />
+
+![Experiment 2 — model graph, page 4](images/ex2-page-04.jpg)
 
 # RESULT
 
